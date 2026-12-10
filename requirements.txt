@@ -1,0 +1,16 @@
+numpy
+pandas
+scikit-learn
+rank_bm25
+fastembed
+requests
+beautifulsoup4
+matplotlib
+torch
+transformers
+sentencepiece
+llama-cpp-python
+python-docx
+pytest
+# optional: anthropic, openai
+streamlit>=1.30   # optional: demo app (app/demo_app.py)

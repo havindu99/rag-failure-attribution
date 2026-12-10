@@ -1,0 +1,108 @@
+{
+ "prompt": {
+  "base": {
+   "n": 40,
+   "correct": 0.575,
+   "abstain_rate": 0.225,
+   "hallucination": 0.275,
+   "faithfulness": 0.7708333333333333,
+   "ctx_relevance": 0.7731952569268217,
+   "by_type": {
+    "answerable": 0.9,
+    "partial": 0.3,
+    "unanswerable": 0.6,
+    "conflicting": 0.5
+   },
+   "gap_acknowledged": 0.3,
+   "part_correct": 1.0,
+   "retrieval_complete": 0.45
+  },
+  "fewshot": {
+   "n": 40,
+   "correct": 0.75,
+   "abstain_rate": 0.55,
+   "hallucination": 0.2,
+   "faithfulness": 0.7115384615384616,
+   "ctx_relevance": 0.7731952569268217,
+   "by_type": {
+    "answerable": 0.8,
+    "partial": 0.9,
+    "unanswerable": 0.9,
+    "conflicting": 0.4
+   },
+   "gap_acknowledged": 0.9,
+   "part_correct": 0.9,
+   "retrieval_complete": 0.45
+  },
+  "strict": {
+   "n": 40,
+   "correct": 0.325,
+   "abstain_rate": 0.275,
+   "hallucination": 0.45,
+   "faithfulness": 0.3919753086419753,
+   "ctx_relevance": 0.7731952569268217,
+   "by_type": {
+    "answerable": 0.4,
+    "partial": 0.5,
+    "unanswerable": 0.1,
+    "conflicting": 0.3
+   },
+   "gap_acknowledged": 0.7,
+   "part_correct": 0.7,
+   "retrieval_complete": 0.45
+  }
+ },
+ "k": {
+  "4": {
+   "n": 40,
+   "correct": 0.575,
+   "abstain_rate": 0.225,
+   "hallucination": 0.275,
+   "faithfulness": 0.7708333333333333,
+   "ctx_relevance": 0.7731952569268217,
+   "by_type": {
+    "answerable": 0.9,
+    "partial": 0.3,
+    "unanswerable": 0.6,
+    "conflicting": 0.5
+   },
+   "gap_acknowledged": 0.3,
+   "part_correct": 1.0,
+   "retrieval_complete": 0.45
+  },
+  "2": {
+   "n": 40,
+   "correct": 0.525,
+   "abstain_rate": 0.25,
+   "hallucination": 0.275,
+   "faithfulness": 0.75,
+   "ctx_relevance": 0.8260201260170159,
+   "by_type": {
+    "answerable": 0.9,
+    "partial": 0.1,
+    "unanswerable": 0.7,
+    "conflicting": 0.4
+   },
+   "gap_acknowledged": 0.1,
+   "part_correct": 0.8,
+   "retrieval_complete": 0.275
+  },
+  "8": {
+   "n": 40,
+   "correct": 0.525,
+   "abstain_rate": 0.15,
+   "hallucination": 0.325,
+   "faithfulness": 0.6911764705882353,
+   "ctx_relevance": 0.6917639414582822,
+   "by_type": {
+    "answerable": 1.0,
+    "partial": 0.2,
+    "unanswerable": 0.4,
+    "conflicting": 0.5
+   },
+   "gap_acknowledged": 0.2,
+   "part_correct": 0.9,
+   "retrieval_complete": 0.575
+  }
+ }
+}

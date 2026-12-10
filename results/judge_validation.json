@@ -1,0 +1,38 @@
+{
+ "correctness_agreement": 0.97,
+ "correctness_agreement_by_type": {
+  "answerable": 0.96,
+  "conflicting": 1.0,
+  "partial": 0.96,
+  "unanswerable": 0.96
+ },
+ "n_audited": 100,
+ "disagreements": [
+  {
+   "qid": "ans-02",
+   "reason": "alias list too narrow (1.448 atm)"
+  },
+  {
+   "qid": "par-16",
+   "reason": "regex missed 'not explicitly mentioned'"
+  },
+  {
+   "qid": "una-24",
+   "reason": "regex missed 'not explicitly stated'"
+  }
+ ],
+ "halluc_truth_pos": 31,
+ "halluc_truth_neg": 19,
+ "nli_only": {
+  "recall": 0.5806451612903226,
+  "false_alarm_rate": 0.0
+ },
+ "lexical_only": {
+  "recall": 0.41935483870967744,
+  "false_alarm_rate": 0.0
+ },
+ "nli_and_entity_grounding": {
+  "recall": 0.7741935483870968,
+  "false_alarm_rate": 0.0
+ }
+}

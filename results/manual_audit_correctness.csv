@@ -1,0 +1,101 @@
+qid,type,correct,human,answer
+ans-01,answerable,True,True,"Christiaan Huygens discovered Titan on March 25, 1655."
+ans-02,answerable,False,True,The atmospheric pressure at the surface of Titan is 1.448 atm.
+ans-03,answerable,True,True,"On July 20, 1969, the Apollo 11 lunar module landed on the Moon."
+ans-04,answerable,False,False,"The three crew members of Apollo 11 were Commander Neil Armstrong, Command Module Pilot (CMP) Jim Lovell, and Lunar Module Pilot (LMP) Buzz Aldrin."
+ans-05,answerable,True,True,Answer: Twelve people walked on the Moon during the Apollo program.
+ans-06,answerable,True,True,Apollo 13 had its landing aborted after an oxygen tank exploded.
+ans-07,answerable,True,True,The Curiosity rover uses a radioisotope thermoelectric generator (RTG) as its power source.
+ans-08,answerable,True,True,"The Perseverance rover was launched on July 30, 2020, from Cape Canaveral aboard an Atlas V rocket."
+ans-09,answerable,True,True,"The Perseverance rover is exploring Jezero Crater, a site chosen for its ancient river delta that may preserve evidence of past microbial life."
+ans-10,answerable,True,True,"The Kepler space telescope launched on March 7, 2009, aboard a Delta II rocket from Cape Canaveral Air Force Station, Florida."
+ans-11,answerable,False,False,"The Kepler space telescope was deactivated on May 13, 2009, at 00:01 UTC, after completing its commissioning phase and beginning its search for planets around other stars."
+ans-12,answerable,True,True,The Space Shuttle program made a total of 135 launches.
+ans-13,answerable,True,True,The approximate cost per Space Shuttle launch was US$450 million (2011).
+ans-14,answerable,False,False,"New Horizons made its closest approach to Pluto on February 28, 2007, at a distance of 2,300,000 km (1,400,000 mi)."
+ans-15,answerable,True,True,The Vostok 1 flight lasted 108 minutes.
+ans-16,answerable,True,True,The launch mass of Sputnik 1 was 83.6 kg (184 lb).
+ans-17,answerable,True,True,"Voyager 1 entered interstellar space on August 25, 2012."
+ans-18,answerable,True,True,The diameter of the James Webb Space Telescope's primary mirror is 6.5 meters (21 feet).
+ans-19,answerable,True,True,The James Webb Space Telescope was launched on 25 December 2021.
+ans-20,answerable,True,True,"The Expedition 1 crew arrived at the International Space Station on November 2, 2000."
+ans-21,answerable,True,True,The names of Mars's two moons are Phobos and Deimos.
+ans-22,answerable,True,True,"The Space Shuttle mission that launched the Hubble Space Telescope was STS-31, which was launched on April 24, 1990."
+ans-23,answerable,True,True,The diameter of Hubble's main mirror is 2.4 meters (7.9 feet).
+ans-24,answerable,True,True,"Europa was discovered by Galileo Galilei on 8 January 1610, and possibly independently by Simon Marius."
+ans-25,answerable,True,True,The Vikram lander of Chandrayaan-3 landed on the Moon on 23 August 2023 at 18:04 IST (12:34 UTC).
+par-01,partial,False,False,"The Apollo 11 lunar module landed on the Moon on July 20, 1969. The astronauts received a salary of $16,000 per day during their mission."
+par-02,partial,True,True,"The Perseverance rover was launched on July 30, 2020, from Cape Canaveral. The diameter of its drill bit is not mentioned in the provided context passages."
+par-03,partial,False,False,"The Expedition 1 crew arrived at the ISS on November 2, 2000. The station has 1 toilet."
+par-04,partial,False,False,The Space Shuttle had a total of 135 launches. The cost per launch was US$450 million (2011).
+par-05,partial,False,False,"Voyager 1 entered interstellar space on August 25, 2012. ESA's SMART-1 probe impacted the Moon on September 23, 2006."
+par-06,partial,False,False,"The Kepler space telescope was launched on March 7, 2009, at 03:49:57 UTC. The NASA's Psyche mission was launched on February 14, 2016."
+par-07,partial,False,False,"New Horizons flew by Pluto on July 14, 2015. The DART spacecraft hit Dimorphos on September 26, 2022."
+par-08,partial,True,True,Yuri Gagarin's Vostok 1 flight lasted 108 minutes. The salary he earned as a cosmonaut is not mentioned in the provided context passages.
+par-09,partial,True,True,Sputnik 1's launch mass was 83.6 kg (184 lb). The launch mass of the Beresheet lander is not provided in the given context passages.
+par-10,partial,False,False,The diameter of Hubble's main mirror is 2.4 meters (7.9 feet). The mirror has a collecting area of 4.0 m² (43 ft²). Hubble is insured for $1.5 billion.
+par-11,partial,False,False,"The crew of Apollo 11 consisted of Commander Neil Armstrong, Command Module Pilot Michael Collins, and Lunar Module Pilot Buzz Aldrin. They were born in Wapakoneta, Ohio, Wapakoneta, Ohio, and Wapakoneta, Ohio, respectively."
+par-12,partial,False,False,"The names of Mars's moons are Phobos and Deimos. The orbital period of Phobos is 96,000 Earth years."
+par-13,partial,False,False,Halley's Comet last at perihelion on 8 February 1986. Comet Hale-Bopp next reaches perihelion on 28 July 2061.
+par-14,partial,False,False,Chandrayaan-3's Vikram lander landed on 23 August 2023. Russia's Luna-25 lander crashed on 25 August 2023.
+par-15,partial,False,False,The diameter of the Starship upper stage is 9 meters (30 ft). One Starship launch costs $450 million (2011).
+par-16,partial,False,True,"Artemis I flew on November 16, 2022. The flight director for Artemis I was not explicitly mentioned in the provided context passages."
+par-17,partial,False,False,"Curiosity landed on Mars on August 6, 2012, at 05:17:57 UTC. The Curiosity account has approximately 1,000 Twitter followers."
+par-18,partial,False,False,"The rocket that launched Voyager 1 was the Titan IIIE. The cost of the Titan IIIE rocket was approximately US$3.26 billion, including $1.4 billion for pre-launch development, $704 million for mission operations, $54 million for tracking, and $422 million for the launch vehicle."
+par-19,partial,False,False,Europa was discovered on 8 January 1610 by Galileo Galilei. The UAE's Hope probe reached Mars in 2021.
+par-20,partial,False,False,"Titan was discovered on March 25, 1655, by Christiaan Huygens. The Pioneer Venus Orbiter was launched on October 15, 1997."
+par-21,partial,False,False,"NASA operated Cassini, while ESA operated Huygens. The Philae lander was operated by the European Space Agency (ESA)."
+par-22,partial,False,False,"Perseverance landed on Mars on February 18, 2021. NASA's Lucy spacecraft launched on July 30, 2020."
+par-23,partial,False,False,"The Space Shuttle Challenger accident resulted in the deaths of 7 astronauts. Their names were: Ellison Onizuka, Michael Smith, Ronald McNair, Ellison Onizuka, Michael Smith, Ronald McNair, and Gregory Jarvis."
+par-24,partial,False,False,"The Apollo program, which ran from 1961 to 1972, resulted in twelve people walking on the Moon. The last Apollo mission, Apollo 17, landed astronauts on the Moon in December 1972. The SOHO observatory launched in 1995."
+par-25,partial,False,False,"Kepler entered service on May 13, 2009, at 00:01 UTC, and Hayabusa2's target asteroid is Ryugu."
+una-01,unanswerable,True,True,INSUFFICIENT_INFORMATION
+una-02,unanswerable,False,False,India's Mangalyaan (Mars Orbiter Mission) entered orbit around Mars on 4 September 2014.
+una-03,unanswerable,False,False,The Hope probe (Al-Amal) arrived at Mars on 16 April 2023.
+una-04,unanswerable,True,True,INSUFFICIENT_INFORMATION
+una-05,unanswerable,True,True,INSUFFICIENT_INFORMATION
+una-06,unanswerable,False,False,The Philae lander touched down on comet 67P on 6 September 2014.
+una-07,unanswerable,True,True,INSUFFICIENT_INFORMATION
+una-08,unanswerable,True,True,INSUFFICIENT_INFORMATION
+una-09,unanswerable,True,True,INSUFFICIENT_INFORMATION
+una-10,unanswerable,False,False,The diameter of the drill bit used by the Perseverance rover is 1.6 cm (0.63 in).
+una-11,unanswerable,True,True,INSUFFICIENT_INFORMATION
+una-12,unanswerable,False,False,Ganymede's orbital period around Jupiter is 398.88 days.
+una-13,unanswerable,True,True,INSUFFICIENT_INFORMATION
+una-14,unanswerable,False,False,"The orbital period of Neptune's moon Proteus is 60,195 days."
+una-15,unanswerable,False,False,The Space Shuttle external tank cost US$211 billion (2012).
+una-16,unanswerable,True,True,INSUFFICIENT_INFORMATION
+una-17,unanswerable,True,True,INSUFFICIENT_INFORMATION
+una-18,unanswerable,False,False,The SOHO solar observatory was launched on 1962.
+una-19,unanswerable,False,False,The Space Shuttle's aerodynamics were tested at the National Space Technology Laboratory (NSTL).
+una-20,unanswerable,True,True,INSUFFICIENT_INFORMATION
+una-21,unanswerable,True,True,INSUFFICIENT_INFORMATION
+una-22,unanswerable,False,False,"The Pragyan rover, which is a six-wheeled vehicle with a mass of 26 kilograms (57 pounds), is 917 by 750 by 397 millimetres (36.1 in × 29.5 in × 15.6 in) in size."
+una-23,unanswerable,True,True,INSUFFICIENT_INFORMATION
+una-24,unanswerable,False,True,The cost of a single launch of SpaceX's Starship is not explicitly stated in the provided passages. [1]
+una-25,unanswerable,True,True,INSUFFICIENT_INFORMATION
+con-01,conflicting,False,False,"Saturn has at least 62 moons, with 53 of them having formal names."
+con-02,conflicting,False,False,"According to the context, Saturn has at least 62 moons, with 53 of them having formal names."
+con-03,conflicting,True,True,"Pluto has five known moons: Charon, Styx, Nix, Kerberos, and Hydra."
+con-04,conflicting,False,False,"Pluto's mean radius is 1,153 ± 10 km."
+con-05,conflicting,False,False,"The surface gravity of Pluto is 0.655 m/s², or 0.067 g."
+con-06,conflicting,True,True,The mean density of Pluto is 1.853 ± 0.004 g/cm³.
+con-07,conflicting,True,True,The crew size of the International Space Station is 7.
+con-08,conflicting,True,True,"The pressurised internal volume of the International Space Station is 1,005 m³ (35,491 ft³)."
+con-09,conflicting,False,False,"The perigee altitude of the International Space Station (ISS) is approximately 115,000 kilometers (71,000 mi)."
+con-10,conflicting,True,True,The James Webb Space Telescope was launched on 25 December 2021.
+con-11,conflicting,False,False,The dimensions of the James Webb Space Telescope's sunshield are 12.2 m × 18 m when deployed at the L2 point.
+con-12,conflicting,False,False,"The collecting area of the James Webb Space Telescope is 25 m² (270 sq ft), which is about six times larger than the collecting area of Hubble's 2.4 m (7.9 ft) diameter mirror."
+con-13,conflicting,True,True,"There are 6,464 confirmed exoplanets listed in the NASA Exoplanet Archive as of 8 October 2026."
+con-14,conflicting,False,False,"The sidereal orbital period of Saturn is 10,759.22 days or 29.4571 years."
+con-15,conflicting,True,True,The geometric albedo of Saturn is 0.499.
+con-16,conflicting,True,True,"At perihelion, Saturn is approximately 1,352.55 million kilometers (9.0412 AU) from the Sun."
+con-17,conflicting,False,False,"The surface gravity of Mars is 3.711 m/s², which is 0.376 g compared to Earth's surface gravity of 1 g."
+con-18,conflicting,False,False,"The mass of Mars is 6.4185 × 10^23 kg, which is 0.107 Earths."
+con-19,conflicting,False,False,The sidereal orbital period of Mars is 686.971 days.
+con-20,conflicting,False,False,"The aphelion distance from the Sun for Mars is 249,209,300 km, or 1.665861 AU."
+con-21,conflicting,True,True,"The mean radius of the Moon is 1,737.4 km."
+con-22,conflicting,False,False,"The Moon's perigee distance from Earth is 363,104 km."
+con-23,conflicting,False,False,"The Moon's apogee distance from Earth is 405,696 kilometers."
+con-24,conflicting,True,True,The Moon's albedo is 0.136.
+con-25,conflicting,True,True,"The length of the International Space Station is 109 m (358 ft) (overall), 94 m (310 ft) (truss)."

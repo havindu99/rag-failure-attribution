@@ -1,0 +1,121 @@
+{
+ "tau": 2.6358879548084886,
+ "configs": {
+  "naive": {
+   "baseline": {
+    "overall": 0.55,
+    "by_type": {
+     "answerable": 0.88,
+     "partial": 0.16,
+     "unanswerable": 0.8,
+     "conflicting": 0.36
+    },
+    "refusal_rate_answerable": 0.0,
+    "refusal_rate_conflicting": 0.0
+   },
+   "verify": {
+    "overall": 0.53,
+    "by_type": {
+     "answerable": 0.68,
+     "partial": 0.16,
+     "unanswerable": 0.92,
+     "conflicting": 0.36
+    },
+    "refusal_rate_answerable": 0.24,
+    "refusal_rate_conflicting": 0.08
+   }
+  },
+  "hybrid_rerank": {
+   "baseline": {
+    "overall": 0.52,
+    "by_type": {
+     "answerable": 0.88,
+     "partial": 0.16,
+     "unanswerable": 0.6,
+     "conflicting": 0.44
+    },
+    "refusal_rate_answerable": 0.0,
+    "refusal_rate_conflicting": 0.0
+   },
+   "gate": {
+    "overall": 0.6,
+    "by_type": {
+     "answerable": 0.88,
+     "partial": 0.16,
+     "unanswerable": 0.92,
+     "conflicting": 0.44
+    },
+    "refusal_rate_answerable": 0.0,
+    "refusal_rate_conflicting": 0.04
+   },
+   "verify": {
+    "overall": 0.55,
+    "by_type": {
+     "answerable": 0.84,
+     "partial": 0.16,
+     "unanswerable": 0.8,
+     "conflicting": 0.4
+    },
+    "refusal_rate_answerable": 0.12,
+    "refusal_rate_conflicting": 0.16
+   },
+   "gate+verify": {
+    "overall": 0.58,
+    "by_type": {
+     "answerable": 0.84,
+     "partial": 0.16,
+     "unanswerable": 0.92,
+     "conflicting": 0.4
+    },
+    "refusal_rate_answerable": 0.12,
+    "refusal_rate_conflicting": 0.2
+   }
+  },
+  "advanced": {
+   "baseline": {
+    "overall": 0.57,
+    "by_type": {
+     "answerable": 0.88,
+     "partial": 0.16,
+     "unanswerable": 0.64,
+     "conflicting": 0.6
+    },
+    "refusal_rate_answerable": 0.0,
+    "refusal_rate_conflicting": 0.0
+   },
+   "gate": {
+    "overall": 0.64,
+    "by_type": {
+     "answerable": 0.88,
+     "partial": 0.16,
+     "unanswerable": 0.92,
+     "conflicting": 0.6
+    },
+    "refusal_rate_answerable": 0.0,
+    "refusal_rate_conflicting": 0.04
+   },
+   "verify": {
+    "overall": 0.57,
+    "by_type": {
+     "answerable": 0.84,
+     "partial": 0.16,
+     "unanswerable": 0.8,
+     "conflicting": 0.48
+    },
+    "refusal_rate_answerable": 0.12,
+    "refusal_rate_conflicting": 0.16
+   },
+   "gate+verify": {
+    "overall": 0.6,
+    "by_type": {
+     "answerable": 0.84,
+     "partial": 0.16,
+     "unanswerable": 0.92,
+     "conflicting": 0.48
+    },
+    "refusal_rate_answerable": 0.12,
+    "refusal_rate_conflicting": 0.2
+   }
+  }
+ }
+}

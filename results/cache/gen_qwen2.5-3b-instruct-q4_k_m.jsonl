@@ -1,0 +1,80 @@
+{"k": "518f4753458e491223c688294ca9074e", "v": "[1] The Dutch astronomer Christiaan Huygens discovered Titan on March 25, 1655."}
+{"k": "8d9f62b8e185f206c2de07da66f0e0f9", "v": "[2] states that Titan's surface pressure is 1.448 atm. [1] confirms Titan has a denser atmosphere than Earth's. [3] mentions Titan's surface pressure. [4] provides additional context about Titan's surface features. [1] gives the surface pressure of Titan. [1] [2]"}
+{"k": "12982d28cfa1df454108cd64148fc256", "v": "[3] states that Apollo 11 landed on the Moon in the Sea of Tranquility on July 20 at 20:17 UTC. Therefore, the lunar module landed on the Moon on July 20, 1969. [3]"}
+{"k": "a3a05ee9dc84d3c8ee9d1d7d3391cb8e", "v": "INSUFFICIENT_INFORMATION [1], [2]"}
+{"k": "509b5150073eba2f92762e11821dcacd", "v": "[1] states that \"in these six spaceflights, twelve people walked on the Moon.\" Therefore, the answer is 12. [1]"}
+{"k": "a750db69ae0736956f67b788ce681244", "v": "Apollo 13 had its landing aborted after an oxygen tank exploded. [1]"}
+{"k": "c1d2d362aeae45d14f9858a356aacc40", "v": "The Curiosity rover uses a radioisotope thermoelectric generator (RTG), like the successful Viking 1 and Viking 2 Mars landers in 1976. [1] [3]"}
+{"k": "d35b6ae2386e629ea75eab984118b7db", "v": "[1] [4] Perseverance was launched on July 30, 2020. [1] provides the exact date, while [4] mentions it was the first powered flight by any aircraft on another planet, confirming the launch date."}
+{"k": "a9abc6f750f7b5104330e864bea5ca0a", "v": "Perseverance is exploring Jezero Crater. [1], [2]"}
+{"k": "a70ea58e6db2f5bff5347ae15d16c688", "v": "The Kepler space telescope launched on March 7, 2009, aboard a Delta II rocket from Cape Canaveral Air Force Station, Florida. [1]"}
+{"k": "48e253d27d3a6afe1342811279881597", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "7ee3544244d496bf0a2abbba831923a0", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "6528198b593e46de74cf46780c897308", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "8f543c6a725b983be9aaf0ecef66aa3f", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "9f1201085d744207c84f433adb09591c", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "98170d38cdc10c270d1ef75973afcc58", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "81fcc0f97a59fb57cae0a795460f3faf", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "3bdc1bcbf4eed8a1baa28aebec5db732", "v": "[1] states that Yuri Gagarin's flight on Vostok 1 lasted 108 minutes. However, the passages do not provide information about his salary as a cosmonaut. [1]"}
+{"k": "916378c2639d83b6afc92cc83edc23a4", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "6e611f2a9864b8da11248059e9b886cd", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "3eae13d80bb62fdb84bf6706c7a05f72", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "1eb855cc17df8ea4ddb21a526ce31aa9", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "8937f1cdbe44392214ddb6d05f564584", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "cb85851c0f3e2da7b76523f2f260703b", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "ed4c16f976593774827367b32fa4d83e", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "01dad91cb8940cad4eb8fa50ddf0aa24", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "ec578086287e2b3a87b937da3dc47119", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "e223925c177601ae3b809afc8c2ad823", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "9a5bdf6d24f61d952c7884eb934bad5f", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "9f57744be9354eff219ee37f647f3eb8", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "fcdb64d346fd3f299049c823520b0d9b", "v": "[2] states that Saturn has 293 known moons. [1] states that Saturn has at least 62 moons. [2] provides a more recent and specific number, making it the most reliable answer. [1] is older and provides a lower number. [3] also states that Saturn has at least 62 moons, which is consistent with [1]. Therefore, the answer is [2]."}
+{"k": "1105be8fb07147d0be7ce30ed8342840", "v": "[1] and [2] state that Saturn has 53 moons with formal names. [1] provides the version date of 2012-12-31, while [2] provides the version date of 2026-11-15. The more recent version is [2]. [1] mentions 62 moons in total, while [2] mentions 293 known moons. [1] is more recent than [2]. [1] states that 53 of Saturn's moons have formal names, which is the answer to the question. [2] states that 63 of Saturn's moons have formal names, which is more than the answer from [1]. [3] does not provide information about the"}
+{"k": "44ce49ef562a13d257822cddb989ed2d", "v": "[1] states that Pluto has five known moons. [2] and [3] also confirm this number, with [2] listing four known moons and [3] mentioning the addition of two more moons. [4] provides additional details about the moons but does not affect the count of known moons. [1] [2] [3]"}
+{"k": "d7a119705a60eb384381e843a5eade85", "v": "[1] and [3] provide different mean radius values for Pluto. [1] states the mean radius as 1,153 \u00b1 10 km, while [3] states it as 1,188.3 \u00b1 0.8 km. Since the question asks for the mean radius, and the passages do not specify which one is more recent or accurate, both values are provided. [1]"}
+{"k": "252eac253a8fbb355e6aaa4ed31c85bb", "v": "[3] Surface gravity: 0.655 m/s\u00b2 0.067 g"}
+{"k": "106ee867b616d23c2129629326b1732f", "v": "[1] and [3] provide conflicting values for Pluto's mean density. From [1]: 1.853 \u00b1 0.004 g/cm\u00b3, and from [3]: 1.853 \u00b1 0.004 g/cm\u00b3. The more recent version is from [3] with a value of 1.853 \u00b1 0.004 g/cm\u00b3."}
+{"k": "8dbfa0132da44f48b93db104c87014df", "v": "[1] The crew size of the International Space Station is 7."}
+{"k": "cdfa7fc7a0b914e268fc59afe0bcac57", "v": "[3] states the pressurised volume of the International Space Station is 1,005.0 m\u00b3. [4] also mentions the pressurised volume as 1,005.0 m\u00b3, which is more recent. [3] provides a slightly different value, but both recent sources agree on 1,005.0 m\u00b3. [1] does not provide this information. [2] mentions a pressurised volume of 837 m\u00b3, which is less than 1,005.0 m\u00b3."}
+{"k": "3c194117ca908073c1f180f82c3181ef", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "99a1c0f514e063ce57321d0174ba3f42", "v": "[3] states that the James Webb Space Telescope was launched on 25 December 2021 on an Ariane 5 rocket from Kourou, French Guiana. [3]"}
+{"k": "67eabbeeeaa32cb46dac20313e05f2d2", "v": "[1] Titan was discovered in 1655 by the Dutch astronomer Christiaan Huygens."}
+{"k": "fadc937aedf8d93fdaef81a863836039", "v": "The surface pressure of Titan is 146.7 kPa (1.45 atm). [1]"}
+{"k": "c6ba426a2362ff5a729ff08176eb152e", "v": "[1] Apollo 11 lunar module landed on the Moon on July 20, 1969, 20:17:40 UTC."}
+{"k": "89788bb6044cc6b54e8aea0b6ae7cab7", "v": "[1] The three crew members of Apollo 11 were Neil Armstrong, Michael Collins, and Buzz Aldrin."}
+{"k": "58ebb046e02d4161d31177add836bcd0", "v": "[1] Twelve people walked on the Moon during the Apollo program."}
+{"k": "fe4d56c1b4cb0496e533e925e489ce71", "v": "[1] Apollo 13 landing had to be aborted after an oxygen tank exploded en route to the Moon. Therefore, the Apollo mission with its landing aborted after an oxygen tank exploded was Apollo 13. [1]"}
+{"k": "2f8faaa25ac7161bf0974165b1bb1dc5", "v": "The Curiosity rover uses a radioisotope thermoelectric generator (RTG). [1]"}
+{"k": "f8ae6a2a34a01fef06148310d1d3d102", "v": "[1] Perseverance was launched on July 30, 2020, 11:50 UTC."}
+{"k": "402e37ffa220c9213d59135678ba1e29", "v": "[1] Perseverance rover is exploring in Jezero crater, Mars."}
+{"k": "6129d10e1699e9e143f386595e9f4d95", "v": "The Kepler space telescope launched on March 7, 2009, aboard a Delta II (7925-10L) rocket. [1]"}
+{"k": "9ead8dfbd7a40579133cfcb61fa2629b", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "784d3ea747ef8d39c05bc231f4f4d79e", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "a82877ec188d0592da026e37ee1e6822", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "84ff6e19de93291b927a303eab935b6a", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "e0a4e283d8ba1402961ba7788fa531ed", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "b05d27e1e5baec913194af17536c740b", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "1560e26f90bd04f6dc6ab6d15b4362fd", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "4161d8d5790e786cde3e689188391df4", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "b5989900ba43bd6292108a8793b9e876", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "056189fa9f12c62abca87b668e3f7ef6", "v": "INSUFFICIENT_INFORMATION [1]"}
+{"k": "67e098a332a0fd17036405a94822b2c0", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "76e145c4b707ac8823fd571cd5b6371d", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "575e3578a807a193d3c00c12a51b074c", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "42a3d42da90862bab52b8bebbe6cc8f0", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "9f0455974c3020416419d2d8f37a7241", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "ab05324fc7cb9210b225791ded504688", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "51b35a32ad6fe94e9d0c7f917eafe2ad", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "ae816693aaf51b61512157c99e2cc79c", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "7015f82fc55eb4208d923afb2bdb3bdd", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "0b43a4cb9919eae57372616205b987c4", "v": "INSUFFICIENT_INFORMATION"}
+{"k": "c514c6fc72450d6c4361e09853845bec", "v": "[2] states that Saturn has at least 62 moons. [1] states that Saturn has 293 known moons. There is a discrepancy between the two passages. The more recent passage [1] (version date: 2026-11-15) indicates Saturn has 293 moons, while the older one [2] (version date: 2012-12-31) states 62 moons."}
+{"k": "2449c6c858cf8f5182af8fb9d6fbd11a", "v": "[2] states that Saturn has at least 62 moons, 53 of which have formal names. Therefore, the answer is 53."}
+{"k": "5c3785f101cc76e76eeebb53169345e2", "v": "[1] states that Pluto has five known moons. [2] also mentions Pluto has four known moons, but this is outdated as of 2011. The more recent information from [1] is more accurate. Therefore, the answer is 5. [1]"}
+{"k": "0062aa665dd7181faee45bb885d71fab", "v": "[1] states that Pluto's mean radius is 1,188.3 \u00b1 0.8 km, while [2] states it is 1,161 km. The more recent value is from [1] with a radius of 1,188.3 \u00b1 0.8 km. [1]"}
+{"k": "08ae4610bc0f3ea311be8a5b0e89c3c0", "v": "The surface gravity of Pluto is 0.655 m/s\u00b2. [2]"}
+{"k": "d2f3c94e7d2aa6f8b711a2854927c4f2", "v": "[1] The mean density of Pluto is 1.853 \u00b1 0.004 g/cm\u00b3. [2] The mean density of Pluto is 2.03 \u00b1 0.06 g/cm\u00b3. The recent value is from passage [1] with a density of 1.853 \u00b1 0.004 g/cm\u00b3, which is more recent than the value from passage [2] of 2.03 \u00b1 0.06 g/cm\u00b3."}
+{"k": "458073dc055c11125fcdb3a06cf2ee4d", "v": "The crew size of the International Space Station is 7. [1]"}
+{"k": "ce74b544ae11dfb76a3bf4d1c440cc82", "v": "[1] The pressurised volume of the International Space Station is 1,005.0 m\u00b3 (35,491 cu ft). [2] This value is more recent, as it was updated on 2011-12-31, while [1] was from 2026-11-20."}
+{"k": "3f48305cb03e8b3de7ac99d6dc7d8049", "v": "The ISS's perigee altitude is 413 km (256.6 mi) AMSL. [1]"}
+{"k": "46147c23567bc0739b81040455a0853b", "v": "The James Webb Space Telescope was launched on 25 December 2021 (2021-12-25), 12:20 UTC. [1]"}
