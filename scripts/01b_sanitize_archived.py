@@ -6,7 +6,7 @@ import json, re, pathlib
 RAW = pathlib.Path(__file__).resolve().parents[1] / "data" / "raw"
 log = {}
 for p in sorted(RAW.glob("*_20??.json")):
-    d = json.loads(p.read_text()); ry = int(d["revision_ts"][:4]); removed = []
+    d = json.loads(p.read_text(encoding="utf-8")); ry = int(d["revision_ts"][:4]); removed = []
     out_lines = []
     for line in d["text"].split("\n"):
         # split into sentences, drop leaked ones
@@ -23,7 +23,7 @@ for p in sorted(RAW.glob("*_20??.json")):
     if removed:
         d["text"] = "\n".join(out_lines)
         d["sanitized_removed_sentences"] = len(removed)
-        p.write_text(json.dumps(d, ensure_ascii=False, indent=1))
+        p.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
         log[p.stem] = removed
-json.dump(log, open(RAW.parent / "sanitize_log.json", "w"), indent=1)
+json.dump(log, open(RAW.parent / "sanitize_log.json", "w", encoding="utf-8"), indent=1)
 print({k: len(v) for k, v in log.items()})

@@ -126,7 +126,7 @@ def done(doc_id):
 
 
 def save(doc):
-    (RAW / f"{doc['doc_id']}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1))
+    (RAW / f"{doc['doc_id']}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{doc['doc_id']:42s} {doc['revision_ts'][:10]} {len(doc['text']):6d} chars")
 
 

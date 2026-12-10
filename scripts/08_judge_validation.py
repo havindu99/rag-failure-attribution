@@ -36,5 +36,5 @@ for name, col in [("nli_only", "faithfulness_nli"), ("lexical_only", "faithfulne
     det = [bool(new.loc[i, col] < 1.0) if pd.notna(new.loc[i, col]) else False for i in pos]
     fa = [bool(new.loc[i, col] < 1.0) if pd.notna(new.loc[i, col]) else False for i in neg]
     out[name] = {"recall": sum(det) / len(pos), "false_alarm_rate": (sum(fa) / len(neg)) if neg else None}
-json.dump(out, open(ROOT / "results" / "judge_validation.json", "w"), indent=1)
+json.dump(out, open(ROOT / "results" / "judge_validation.json", "w", encoding="utf-8"), indent=1)
 print(json.dumps(out, indent=1))

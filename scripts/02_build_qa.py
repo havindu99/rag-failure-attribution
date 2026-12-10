@@ -55,5 +55,5 @@ for q in qa:
 
 if errors:
     print("\n".join(errors)); print(f"\n{len(errors)} problems"); sys.exit(1)
-(ROOT / "data" / "qa.jsonl").write_text("\n".join(json.dumps(q, ensure_ascii=False) for q in out) + "\n")
+(ROOT / "data" / "qa.jsonl").write_text("\n".join(json.dumps(q, ensure_ascii=False) for q in out) + "\n", encoding="utf-8")
 print("OK", len(out), dict(collections.Counter(q["type"] for q in out)))

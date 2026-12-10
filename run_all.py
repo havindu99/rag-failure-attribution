@@ -4,7 +4,7 @@
     python run_all.py --steps generate,evaluate,analysis,figures,report
     python run_all.py --all
 Generation needs the GGUF models: python scripts/00_download_models.py --all"""
-import argparse, subprocess, sys, pathlib
+import argparse, os, subprocess, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent; PY = sys.executable
 S = lambda *a: [PY, *a]
 STEPS = {
@@ -33,4 +33,4 @@ if a.list or not (a.steps or a.all): print("steps:", ", ".join(STEPS)); sys.exit
 for st in (ORDER if a.all else a.steps.split(",")):
     for cmd in STEPS[st]:
         print(f"\n=== [{st}] {' '.join(cmd[1:])}", flush=True)
-        if subprocess.call(cmd, cwd=ROOT) != 0: sys.exit(f"step failed: {st}")
+        if subprocess.call(cmd, cwd=ROOT, env={**os.environ, "PYTHONUTF8": "1"}) != 0: sys.exit(f"step failed: {st}")

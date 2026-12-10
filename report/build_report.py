@@ -1,4 +1,4 @@
-import sys, pathlib, re, subprocess, shutil
+import sys, pathlib, re, subprocess, shutil, json
 ROOT = pathlib.Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / "report"))
 from docbuilder import Report
 import ch_front, ch_system, ch_retrieval, ch_generation, ch_attribution, ch_discussion, ch_end, ch_back, ch_cases
@@ -26,6 +26,21 @@ def build(pages=None):
     r.finalize(pages)
     r.save(str(OUT)); return r
 
+MAP = pathlib.Path(__file__).with_name("page_map.json")
+HAVE_TOOLS = all(shutil.which(t) for t in ("soffice", "pdfinfo", "pdftotext", "zip"))
+
+
+def _save_map(p): MAP.write_text(json.dumps({"|".join(map(str, k)): v for k, v in p.items()}), encoding="utf-8")
+
+
+def _load_map():
+    if not MAP.exists(): return {}
+    out = {}
+    for k, v in json.loads(MAP.read_text(encoding="utf-8")).items():
+        a, b = k.split("|", 1); out[(a, int(b) if b.isdigit() and a != "h" else b)] = v
+    return out
+
+
 def to_pdf():
     tmp = OUT.parent / "_t.docx"; shutil.copy(OUT, tmp); subprocess.run(["zip", "-qd", str(tmp), "*/"], capture_output=True)
     subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", str(OUT.parent), str(tmp)], capture_output=True)
@@ -35,6 +50,8 @@ def to_pdf():
 def norm(x): return re.sub(r"\s+", " ", x).strip()
 
 if __name__ == "__main__":
+    if not HAVE_TOOLS:          # e.g. Windows without LibreOffice/poppler: build the .docx using the stored page numbers
+        build(_load_map()); print("saved", OUT, "(LibreOffice/poppler not found: page numbers taken from page_map.json; update the field in Word if needed)"); sys.exit(0)
     r = build()                                   # pass 1: layout without page numbers
     pg = to_pdf(); start = 4                      # first body page index (title, declaration, contents, lists)
     while start < len(pg) and "Abstract" not in pg[start][:300]: start += 1
@@ -45,6 +62,6 @@ if __name__ == "__main__":
     for kind, n, t in r.caps:
         for i in range(start, len(pg)):
             if re.search(rf"(?m)^\s*{kind} {n}\. ", pg[i]): pages[(kind, n)] = i + 1; break
-    build(pages)                                  # pass 2: same layout, with page numbers
+    _save_map(pages); build(pages)                # pass 2: same layout, with page numbers
     pg2 = to_pdf(); pdf = OUT.parent / "_t.pdf"; shutil.copy(pdf, OUT.with_suffix(".pdf")); (OUT.parent / "_t.docx").unlink(); pdf.unlink()
     print("saved", OUT, "pages:", len(pg2), "| headings located:", sum(1 for k in pages if k[0] == "h"), "/", len(r.heads))

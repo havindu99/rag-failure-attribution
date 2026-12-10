@@ -67,7 +67,7 @@
      ],
      "faithfulness_nli": 0.6515151515151515,
      "faithfulness_lex": 0.7803030303030302,
-     "ctx_relevance": 0.8058715483329619,
+     "ctx_relevance": 0.8058715483329622,
      "hallucination": 0.76,
      "hallucination_ci": [
       0.5656994004476144,
@@ -126,7 +126,7 @@
       0.34654013980238163
      ],
      "abstain_rate": 0.0,
-     "token_f1": 0.22940369616623485,
+     "token_f1": 0.22940369616623488,
      "sem_sim": 0.6461004424095154,
      "claims_per_answer": 1.0,
      "current_value": 0.6,
@@ -264,7 +264,7 @@
      ],
      "faithfulness_nli": 0.6666666666666666,
      "faithfulness_lex": 0.7651515151515151,
-     "ctx_relevance": 0.8058715483329619,
+     "ctx_relevance": 0.8058715483329622,
      "hallucination": 0.76,
      "hallucination_ci": [
       0.5656994004476144,
@@ -323,7 +323,7 @@
       0.34654013980238163
      ],
      "abstain_rate": 0.0,
-     "token_f1": 0.2209055389748319,
+     "token_f1": 0.22090553897483192,
      "sem_sim": 0.6360934352874756,
      "claims_per_answer": 1.0,
      "current_value": 0.44,
@@ -418,7 +418,7 @@
      0.40626239477955695
     ],
     "abstain_rate": 0.27,
-    "token_f1": 0.35139597686137053,
+    "token_f1": 0.3513959768613706,
     "sem_sim": 0.7480150592327118,
     "claims_per_answer": 0.95
    },
@@ -489,7 +489,7 @@
      ],
      "faithfulness_nli": 0.4,
      "faithfulness_lex": 0.8,
-     "ctx_relevance": 0.21742896279738055,
+     "ctx_relevance": 0.21742896279738058,
      "hallucination": 0.2,
      "hallucination_ci": [
       0.08860454100652486,
@@ -521,7 +521,7 @@
       0.2496651212295782
      ],
      "abstain_rate": 0.04,
-     "token_f1": 0.20094757479821418,
+     "token_f1": 0.2009475747982142,
      "sem_sim": 0.6302305030822754,
      "claims_per_answer": 0.96,
      "current_value": 0.36,

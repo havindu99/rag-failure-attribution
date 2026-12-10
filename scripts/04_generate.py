@@ -34,7 +34,7 @@ bymap = {c.chunk_id: c for c in chunks}
 out_dir = ROOT / "results" / "gen"; out_dir.mkdir(exist_ok=True, parents=True)
 tag = a.config + ("" if a.prompt == "base" else "+" + a.prompt)
 out_f = out_dir / f"{a.model}__{tag}__{a.mode}__k{a.k}.jsonl"
-done = {json.loads(l)["qid"] for l in open(out_f)} if out_f.exists() else set()
+done = {json.loads(l)["qid"] for l in open(out_f, encoding="utf-8")} if out_f.exists() else set()
 
 models = {"qwen1.5b": "qwen2.5-1.5b-instruct-q4_k_m.gguf", "qwen3b": "qwen2.5-3b-instruct-q4_k_m.gguf"}
 if a.model == "extractive":
@@ -69,6 +69,6 @@ for n, q in enumerate(qs, 1):
         r = pipe.answer(q.question, chunks=[], scores=[])
         rec = {"chunk_ids": [], "scores": [], "conflict": {}}
     rec.update({"qid": q.id, "type": q.type, "answer": r.answer, "gated": r.gated, "latency_s": round(r.latency_s, 2)})
-    with open(out_f, "a") as f: f.write(json.dumps(rec) + "\n")
+    with open(out_f, "a", encoding="utf-8") as f: f.write(json.dumps(rec) + "\n")
     print(f"[{n}/{len(qs)}] {q.id} {r.latency_s:5.1f}s  {r.answer[:90]!r}", flush=True)
 print("done", out_f, f"{time.time()-t0:.0f}s")

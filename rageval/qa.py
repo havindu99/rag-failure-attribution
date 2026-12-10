@@ -28,7 +28,7 @@ class Question:
 def load_questions(path=None) -> list[Question]:
     path = path or ROOT / "data" / "qa.jsonl"
     out = []
-    for line in open(path):
+    for line in open(path, encoding="utf-8"):
         d = json.loads(line)
         out.append(Question(**{k: d[k] for k in Question.__dataclass_fields__ if k in d}))
     return out

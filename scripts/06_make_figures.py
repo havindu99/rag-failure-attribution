@@ -45,7 +45,7 @@ def fig_architecture():
 
 # ---------------------------------------------------------------- F2 dataset
 def fig_dataset():
-    qs = [json.loads(l) for l in open(ROOT / "data" / "qa.jsonl")]
+    qs = [json.loads(l) for l in open(ROOT / "data" / "qa.jsonl", encoding="utf-8")]
     fig, ax = plt.subplots(1, 2, figsize=(9, 3.4))
     cnt = collections.Counter(q["type"] for q in qs)
     ax[0].bar(TYPES, [cnt[t] for t in TYPES], color=PAL[:4], width=.6); bar_labels(ax[0], "{:.0f}", 9)
@@ -94,13 +94,13 @@ def fig_retrieval():
         ax.bar(x - .2, c["CurrentVersion@5"], .38, color=PAL[0], label="newest version retrieved"); ax.bar(x + .2, c["BothVersions@5"], .38, color=PAL[1], label="both versions retrieved")
         ax.set_xticks(x); ax.set_xticklabels(SYS, fontsize=8); ax.set_ylim(0, 1.05); ax.legend(loc="lower right"); ax.set_title("Conflicting questions: can the conflict even be seen? (K=5)", loc="left", fontsize=10); save("f07_conflict_retrieval")
     # score distribution for the gate
-    runs = json.load(open(ROOT / "results" / "retrieval_runs.json")); allq = pd.read_csv(ROOT / "results" / "retrieval_per_question.csv")
+    runs = json.load(open(ROOT / "results" / "retrieval_runs.json", encoding="utf-8")); allq = pd.read_csv(ROOT / "results" / "retrieval_per_question.csv")
     return pq
 
 def fig_gate():
     f = ROOT / "results" / "gate_analysis.json"
     if not f.exists(): return
-    d = json.load(open(f)); fig, ax = plt.subplots(1, 2, figsize=(10, 3.3))
+    d = json.load(open(f, encoding="utf-8")); fig, ax = plt.subplots(1, 2, figsize=(10, 3.3))
     bins = np.linspace(min(d["unans"] + d["ans"]), max(d["unans"] + d["ans"]), 25)
     ax[0].hist(d["ans"], bins, color=PAL[0], alpha=.85, label="answerable / partial / conflicting"); ax[0].hist(d["unans"], bins, color=PAL[1], alpha=.85, label="unanswerable")
     ax[0].axvline(d["threshold"], color=INK, ls="--", lw=1.2); ax[0].set_xlabel("top-1 cross-encoder score"); ax[0].legend(fontsize=8); ax[0].set_title("Can retrieval confidence detect unanswerable questions?", loc="left", fontsize=9)

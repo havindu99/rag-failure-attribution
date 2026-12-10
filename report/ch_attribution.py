@@ -11,7 +11,7 @@ def retrieval_modes(df_main, S):
     from rageval.corpus import load_documents, build_chunks
     from rageval.qa import load_questions, gold_sets
     chunks = build_chunks(load_documents(), 900, 150); qs = {q.id: q for q in load_questions()}
-    runs = json.load(open(ROOT / "results" / "retrieval_runs.json")); cnt = collections.Counter(); det = []
+    runs = json.load(open(ROOT / "results" / "retrieval_runs.json", encoding="utf-8")); cnt = collections.Counter(); det = []
     for _, r in df_main[(df_main.retr_status.isin(["partial", "miss"])) & (~df_main.correct.astype(bool))].iterrows():
         q = qs[r.qid]; per_ev, rel, rdocs = gold_sets(q, chunks)
         top10 = [c for c, _ in runs[f"c900|hybrid+rerank|{q.id}"]]; top4 = top10[:4]
@@ -24,7 +24,7 @@ def retrieval_modes(df_main, S):
     return cnt
 
 def attribution(r, S, F):
-    J = json.load(open(ROOT / "results" / "summary_qwen1.5b.json")); C = J["configs"]
+    J = json.load(open(ROOT / "results" / "summary_qwen1.5b.json", encoding="utf-8")); C = J["configs"]
     df = pd.read_csv(ROOT / "results" / "gen_eval_qwen1.5b.csv"); main = df[df.config == "hybrid_rerank"]
     r.h("9  Failure Attribution: Retrieval or Generation? (Advanced Challenge)", 1)
     r.p("This chapter answers RQ4. For every incorrect answer of the main pipeline we apply the counterfactual protocol of Section 5.3: was the evidence in the retrieved context, and would the generator have answered correctly if it had been handed the gold evidence (oracle) or no context at all (empty)?", "j")

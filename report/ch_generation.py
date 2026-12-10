@@ -9,8 +9,8 @@ def pct(x, d=0): return f"{100*x:.{d}f}%"
 def ci(c): return f"[{c[0]:.2f}, {c[1]:.2f}]"
 
 def generation(r, S, F):
-    J = json.load(open(ROOT / "results" / "summary_qwen1.5b.json")); C = J["configs"]; G = J["gate"]
-    V = json.load(open(ROOT / "results" / "judge_validation.json"))
+    J = json.load(open(ROOT / "results" / "summary_qwen1.5b.json", encoding="utf-8")); C = J["configs"]; G = J["gate"]
+    V = json.load(open(ROOT / "results" / "judge_validation.json", encoding="utf-8"))
     r.h("8  Results: Generation", 1)
     r.p("This chapter answers RQ2, RQ3 and RQ5. Unless stated otherwise the generator is Qwen2.5-1.5B-Instruct, K = 4 passages of up to 900 characters, and all numbers are computed on the full 100-question set. Three pipeline configurations are compared: **naive** (dense retrieval, plain prompt), **hybrid + rerank** (the main system) and **advanced** (hybrid + rerank plus the conflict detector with version-aware prompting). The oracle row gives the generator the gold evidence only.", "j")
     r.h("8.1  Headline metrics", 2)
@@ -82,7 +82,7 @@ def generation(r, S, F):
     r.table(["Category", "Correct 1.5B", "Correct 3B", "Abstain 1.5B", "Abstain 3B", "Oracle 1.5B", "Oracle 3B"], rows, [2.8, 2.2, 2.2, 2.2, 2.2, 2.2, 2.2], "Model-size ablation on the 40-question subset (hybrid + rerank).", font=8.5)
     pa, pb = a[a.type == "partial"], b[b.type == "partial"]
     r.p(f"The larger model is better where the failure was *over-compliance*: it abstains on all unanswerable questions in the subset (accuracy {a[a.type=='unanswerable'].correct.mean():.2f} versus {b[b.type=='unanswerable'].correct.mean():.2f}) and resolves conflicts to the current value more often ({a[a.type=='conflicting'].current_value.mean():.2f} versus {b[b.type=='conflicting'].current_value.mean():.2f}). Its overall correctness rises from {b.correct.mean():.2f} to {a.correct.mean():.2f}. The gain has a price: the 3B model abstains in {a.abstained.mean():.0%} of all answers (1.5B: {b.abstained.mean():.0%}), including on partial questions, where it often refuses entirely instead of answering the supported half; partial accuracy is {pa.correct.mean():.2f} (1.5B: {pb.correct.mean():.2f}) and the oracle accuracy drops from {b.oracle_correct.mean():.2f} to {a.oracle_correct.mean():.2f} for the same reason. The failure shifts from *hallucinated completion* to *over-abstention*, so scale alone does not solve the partial-answer problem; it needs an explicit instruction and evaluation of 'answer the supported part and state what is missing'. In the attribution, the 3B failures are almost entirely generation-side ({int(a.attribution.isin(['generation','both']).sum())} of {int((a.attribution!='ok').sum())}), and none are retrieval-induced, which confirms that the retrieval-induced hallucinations are a property of the weaker model.", "j")
-    V = json.load(open(ROOT / "results" / "verification.json"))["configs"]
+    V = json.load(open(ROOT / "results" / "verification.json", encoding="utf-8"))["configs"]
     r.h("8.8  Verification layer", 2)
     r.p("A second safeguard was simulated post hoc: after generation, an answer that contains a claim the strict faithfulness judge (NLI plus entity grounding) cannot support is replaced by an abstention. This verification layer is evaluated alone and together with the confidence gate. (The gate threshold is the one calibrated in Section 8.4; it is only defined for the reranked configurations.)", "j")
     rows = []
@@ -93,7 +93,7 @@ def generation(r, S, F):
     r.p(f"The verification layer alone adds only a little ({v['baseline']['overall']:.2f} to {v['verify']['overall']:.2f}) because the judge flags unsupported answers mostly on partial questions, and refusing them cannot make a partial answer correct. Combined with the gate it is slightly *worse* than the gate alone ({v['gate']['overall']:.2f} versus {v['gate+verify']['overall']:.2f}), since it also refuses correct answerable and conflicting answers that contain a harmless unsupported detail (the refusal rate on answerable questions is {v['gate+verify']['refusal_rate_answerable']:.2f}). The retrieval-confidence gate is therefore the better safeguard for this system; a verification step needs a higher-precision claim checker before it pays off.", "j")
 
     # ---- 8.9 prompt and K ablations
-    AB = json.load(open(ROOT / "results" / "ablations.json"))
+    AB = json.load(open(ROOT / "results" / "ablations.json", encoding="utf-8"))
     r.h("8.9  Prompt and context-size ablations", 2)
     r.p("Two cheap interventions were tested on the same 40-question subset (the first ten questions of each category; 1.5B generator, hybrid + rerank). **Prompt variants:** *base* (the prompt used everywhere else), *strict* (the model must split the question into parts and write 'Supported: ... / Not stated: ...') and *few-shot* (strict plus two invented examples, one partial and one unanswerable, with entities that do not occur in the corpus). **Context size:** K = 2, 4 and 8 passages with the base prompt. Because n = 10 per category the numbers are indicative only. For the structured variants the labels 'Supported:' and 'Not stated:' are removed before faithfulness is judged, so that they are not counted as unsupported text.", "j")
     P = AB["prompt"]; rows = []

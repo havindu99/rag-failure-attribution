@@ -44,7 +44,7 @@ class Chunk:
 def load_documents(raw_dir: pathlib.Path = RAW) -> list[Document]:
     docs = []
     for p in sorted(pathlib.Path(raw_dir).glob("*.json")):
-        d = json.loads(p.read_text())
+        d = json.loads(p.read_text(encoding="utf-8"))
         d["text"] = d["text"].replace("\xa0", " ")
         docs.append(Document(**{k: d[k] for k in Document.__dataclass_fields__}))
     return docs

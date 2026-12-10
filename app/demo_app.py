@@ -13,7 +13,7 @@ def pipeline(retriever, model, k, gate, conflicts): return build(retriever, mode
 
 with st.sidebar:
     retriever = st.selectbox("Retriever", ["hybrid_rerank", "hybrid", "dense", "bm25"])
-    model = st.selectbox("Generator", ["qwen1.5b", "qwen3b", "extractive"])
+    model = st.selectbox("Generator", ["qwen1.5b", "qwen3b", "hf-qwen1.5b", "hf-qwen0.5b", "extractive"])
     k = st.slider("Passages to LLM (K)", 1, 8, 4)
     use_gate = st.checkbox("Confidence gate (abstain if top rerank score < tau)", True)
     gate = st.slider("tau", 0.0, 8.0, 2.64, 0.05) if use_gate and retriever == "hybrid_rerank" else None

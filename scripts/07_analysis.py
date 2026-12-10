@@ -84,6 +84,6 @@ S["gate"] = {"auroc": auroc, "threshold": thr, "dev_bal_acc": float(max(accs)), 
              "all_overall_after": float(ga.gated_correct.mean()), "n_dev": int(len(dev)), "n_test": int(len(test)),
              "gate_rate_by_type_test": {t: float((test[test.type == t].top_score < thr).mean()) for t in TYPES}}
 json.dump({"ans": g[g.is_unans == 0].top_score.tolist(), "unans": g[g.is_unans == 1].top_score.tolist(), "threshold": thr, "auroc": auroc,
-           "thr_grid": grid.tolist(), "bal_acc": accs}, open(ROOT / "results" / "gate_analysis.json", "w"))
-json.dump(S, open(ROOT / "results" / f"summary_{MODEL}.json", "w"), indent=1, default=float)
+           "thr_grid": grid.tolist(), "bal_acc": accs}, open(ROOT / "results" / "gate_analysis.json", "w", encoding="utf-8"))
+json.dump(S, open(ROOT / "results" / f"summary_{MODEL}.json", "w", encoding="utf-8"), indent=1, default=float)
 print(json.dumps(S["gate"], indent=1)); print("saved summary")

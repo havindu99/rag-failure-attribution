@@ -4,9 +4,10 @@ abstention was triggered."""
 import argparse, sys, json
 from .corpus import load_documents, build_chunks, ROOT
 from .retrievers import BM25Retriever, DenseRetriever, HybridRetriever, CrossEncoderReranker
-from .generators import LlamaCppGenerator, ExtractiveGenerator, AnthropicGenerator
+from .generators import LlamaCppGenerator, ExtractiveGenerator, AnthropicGenerator, TransformersGenerator
 from .rag import RAGPipeline, ConflictDetector
 
+HF_MODELS = {"hf-qwen1.5b": "Qwen/Qwen2.5-1.5B-Instruct", "hf-qwen0.5b": "Qwen/Qwen2.5-0.5B-Instruct"}   # PyTorch fallback
 MODELS = {"qwen1.5b": "qwen2.5-1.5b-instruct-q4_k_m.gguf", "qwen3b": "qwen2.5-3b-instruct-q4_k_m.gguf"}
 
 
@@ -18,6 +19,7 @@ def build(retriever="hybrid_rerank", model="qwen1.5b", k=4, gate=None, conflicts
         dense = DenseRetriever(chunks, tag="c%d" % chunk[0])
         r = {"dense": dense, "hybrid": HybridRetriever(bm25, dense)}.get(retriever) or CrossEncoderReranker(HybridRetriever(bm25, dense))
     if model == "extractive": gen = ExtractiveGenerator()
+    elif model.startswith("hf-"): gen = TransformersGenerator(HF_MODELS[model])
     elif model.startswith("claude"): gen = AnthropicGenerator(model)
     else: gen = LlamaCppGenerator(str(ROOT / "models" / MODELS[model]))
     cd = ConflictDetector(None) if conflicts else None      # version signal only (no NLI model needed)

@@ -4,7 +4,7 @@ import json, pathlib
 import numpy as np, pandas as pd
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 TYPES = ["answerable", "partial", "unanswerable", "conflicting"]
-df = pd.read_csv(ROOT / "results" / "gen_eval_qwen1.5b.csv"); G = json.load(open(ROOT / "results" / "gate_analysis.json"))
+df = pd.read_csv(ROOT / "results" / "gen_eval_qwen1.5b.csv"); G = json.load(open(ROOT / "results" / "gate_analysis.json", encoding="utf-8"))
 tau = G["threshold"]; out = {"tau": tau, "configs": {}}
 
 def apply(d, gate, verify):
@@ -25,5 +25,5 @@ for cfg in ["naive", "hybrid_rerank", "advanced"]:
                    "refusal_rate_answerable": float(flag[d.type == "answerable"].mean()),
                    "refusal_rate_conflicting": float(flag[d.type == "conflicting"].mean())}
     out["configs"][cfg] = r
-json.dump(out, open(ROOT / "results" / "verification.json", "w"), indent=1)
+json.dump(out, open(ROOT / "results" / "verification.json", "w", encoding="utf-8"), indent=1)
 for cfg, r in out["configs"].items(): print(cfg, {k: round(v["overall"], 3) for k, v in r.items()}, r.get("gate+verify", {}).get("by_type"))

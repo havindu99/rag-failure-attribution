@@ -25,7 +25,7 @@ gdir = ROOT / "results" / "gen"
 
 def load(cfg, mode, k=None):
     f = gdir / f"{a.model}__{cfg}__{mode}__k{a.k if k is None else k}.jsonl"
-    return {json.loads(l)["qid"]: json.loads(l) for l in open(f)} if f.exists() else {}
+    return {json.loads(l)["qid"]: json.loads(l) for l in open(f, encoding="utf-8")} if f.exists() else {}
 
 oracle = load("hybrid_rerank", "oracle", 4); empty = load("hybrid_rerank", "empty", 4)   # independent of K and of the prompt variant
 all_rows = []

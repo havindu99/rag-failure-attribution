@@ -99,7 +99,7 @@ class _DiskCache:
         self.path = ROOT / "results" / "cache" / f"gen_{name}.jsonl"
         self.d = {}
         if self.path.exists():
-            for line in self.path.read_text().splitlines():
+            for line in self.path.read_text(encoding="utf-8").splitlines():
                 r = json.loads(line)
                 self.d[r["k"]] = r["v"]
 
@@ -107,7 +107,7 @@ class _DiskCache:
 
     def put(self, k, v):
         self.d[k] = v
-        with open(self.path, "a") as f:
+        with open(self.path, "a", encoding="utf-8") as f:
             f.write(json.dumps({"k": k, "v": v}) + "\n")
 
 
@@ -132,6 +132,29 @@ class LlamaCppGenerator:
         out = self.llm.create_chat_completion(messages=build_messages(question, contexts),
                                               temperature=0.0, max_tokens=self.max_tokens)
         ans = out["choices"][0]["message"]["content"].strip()
+        self.cache.put(k, ans)
+        return ans
+
+
+class TransformersGenerator:
+    """Fallback for machines whose CPU cannot run the prebuilt llama.cpp wheel (Windows error 0xc000001d = unsupported
+    instruction set). Uses PyTorch + Hugging Face weights (greedy decoding), slower and needs more RAM (about 7 GB in fp32
+    for the 1.5B model; use Qwen/Qwen2.5-0.5B-Instruct for about 2.5 GB). Answers can differ slightly from the Q4 GGUF runs."""
+    def __init__(self, model_id: str = "Qwen/Qwen2.5-1.5B-Instruct", max_tokens: int = 160):
+        import torch
+        from transformers import AutoTokenizer, AutoModelForCausalLM
+        self.name = "hf_" + model_id.split("/")[-1].lower(); self.max_tokens = max_tokens; self.torch = torch
+        self.tok = AutoTokenizer.from_pretrained(model_id)
+        self.model = AutoModelForCausalLM.from_pretrained(model_id, torch_dtype=torch.float32); self.model.eval()
+        self.cache = _DiskCache(self.name)
+
+    def generate(self, question, contexts):
+        k = _key(self.name, question, contexts)
+        if (h := self.cache.get(k)) is not None: return h
+        ids = self.tok.apply_chat_template(build_messages(question, contexts), add_generation_prompt=True, return_tensors="pt", return_dict=True)
+        with self.torch.no_grad():
+            out = self.model.generate(**ids, max_new_tokens=self.max_tokens, do_sample=False)
+        ans = self.tok.decode(out[0][ids["input_ids"].shape[1]:], skip_special_tokens=True).strip()
         self.cache.put(k, ans)
         return ans
 

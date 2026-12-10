@@ -24,6 +24,6 @@ out["k"]["4"] = summarize(base[base.qid.isin(ids)])
 for k in (2, 8):
     f = R / f"gen_eval_qwen1.5b_k{k}.csv"
     if f.exists(): out["k"][str(k)] = summarize(pd.read_csv(f))
-json.dump(out, open(R / "ablations.json", "w"), indent=1)
+json.dump(out, open(R / "ablations.json", "w", encoding="utf-8"), indent=1)
 for part in out:
     for k, v in out[part].items(): print(part, k, {a: round(b, 2) for a, b in v.items() if isinstance(b, float)}, {t: round(x, 2) for t, x in v["by_type"].items()})

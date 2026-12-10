@@ -2,7 +2,7 @@ import json, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 
 def conclusion(r, S, F):
-    J = json.load(open(ROOT / "results" / "summary_qwen1.5b.json")); C = J["configs"]; G = J["gate"]; h = C["hybrid_rerank"]
+    J = json.load(open(ROOT / "results" / "summary_qwen1.5b.json", encoding="utf-8")); C = J["configs"]; G = J["gate"]; h = C["hybrid_rerank"]
     A = h["attribution"]["all"]
     r.h("11  Conclusion", 1)
     r.p("We built a complete, reproducible RAG evaluation framework over 40 public documents and 100 machine-validated questions in four categories, and used it to measure retrieval, generation and the origin of failures.", "j")

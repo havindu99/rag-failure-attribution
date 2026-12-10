@@ -13,9 +13,9 @@ def trunc(s, n): s = " ".join(str(s).split()); return s if len(s) <= n else s[:n
 def cases(r, S, F):
     from rageval.corpus import load_documents, build_chunks
     cid = {c.chunk_id: c for c in build_chunks(load_documents(), 900, 150)}
-    qs = {json.loads(l)["id"]: json.loads(l) for l in open(ROOT / "data" / "qa.jsonl")}
+    qs = {json.loads(l)["id"]: json.loads(l) for l in open(ROOT / "data" / "qa.jsonl", encoding="utf-8")}
     df = pd.read_csv(ROOT / "results" / "gen_eval_qwen1.5b.csv"); h = df[df.config == "hybrid_rerank"].set_index("qid")
-    runs = {json.loads(l)["qid"]: json.loads(l) for l in open(ROOT / "results" / "gen" / "qwen1.5b__hybrid_rerank__real__k4.jsonl")}
+    runs = {json.loads(l)["qid"]: json.loads(l) for l in open(ROOT / "results" / "gen" / "qwen1.5b__hybrid_rerank__real__k4.jsonl", encoding="utf-8")}
     r.h("Appendix D  Case Studies of Failures", 1)
     r.p("Five representative failures of the main pipeline, one for each attribution class, shown with the question, the gold answer, the retrieved context and the verdict of the counterfactual runs.", "j")
     for i, (q, cls) in enumerate(CASES, 1):

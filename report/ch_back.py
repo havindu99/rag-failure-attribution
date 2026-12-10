@@ -35,7 +35,7 @@ def appendix_questions(r, S):
     r.h("Appendix A  The Question Set and Document List", 1)
     r.h("A.1  All 100 questions", 2)
     r.p("Type codes: ANS = answerable, PAR = partially answerable, UNA = unanswerable, CON = conflicting. For conflicting questions the gold answer is the newest value; the older value is shown in brackets.")
-    qs = [json.loads(l) for l in open(ROOT / "data" / "qa.jsonl")]
+    qs = [json.loads(l) for l in open(ROOT / "data" / "qa.jsonl", encoding="utf-8")]
     code = {"answerable": "ANS", "partial": "PAR", "unanswerable": "UNA", "conflicting": "CON"}
     rows = []
     for q in qs:
@@ -46,7 +46,7 @@ def appendix_questions(r, S):
     docs = sorted(pathlib.Path(ROOT / "data" / "raw").glob("*.json"))
     rows = []
     for p in docs:
-        d = json.loads(p.read_text()); rows.append([d["doc_id"], d["title"], d["kind"], d["revision_ts"][:10], f"{len(d['text']):,}"])
+        d = json.loads(p.read_text(encoding="utf-8")); rows.append([d["doc_id"], d["title"], d["kind"], d["revision_ts"][:10], f"{len(d['text']):,}"])
     r.table(["doc_id", "Title", "Kind", "Revision date", "Chars"], rows, [4.6, 5.6, 1.8, 2.4, 1.6], font=7.5, align_num=False)
 
 def appendix_prompt(r, S):

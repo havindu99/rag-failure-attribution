@@ -37,7 +37,7 @@ for cname, (size, ov) in CHUNKINGS.items():
         print(f"   {sname:15s} done {time.time()-t:.0f}s", flush=True)
 df = pd.DataFrame(rows)
 df.to_csv(ROOT / "results" / "retrieval_per_question.csv", index=False)
-json.dump(runs, open(ROOT / "results" / "retrieval_runs.json", "w"))
+json.dump(runs, open(ROOT / "results" / "retrieval_runs.json", "w", encoding="utf-8"))
 metrics = [c for c in df.columns if c.split("@")[0] in ("P", "R", "Hit", "nDCG", "Cov", "DocR", "DocP", "BothVersions", "CurrentVersion") or c in ("MRR", "DocMRR")]
 summ = df[df.type != "unanswerable"].groupby(["chunking", "system"])[metrics].mean().round(4)
 summ.to_csv(ROOT / "results" / "retrieval_summary.csv")
